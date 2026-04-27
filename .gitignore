@@ -1,0 +1,16 @@
+# virtual env
+venv/
+clean_env/
+
+# python cache
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# datasets (optional)
+*.csv
